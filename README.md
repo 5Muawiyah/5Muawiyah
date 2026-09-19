@@ -1,8 +1,9 @@
 ## Muawiyah Jahanzaib
 
-I sit between **finance and engineering**. I take a financial process, work out what it actually has to produce, and build the system that produces it: the data pipeline, the calculation, the controls around it, and the screen someone uses.
+**BSc (Hons) Accounting and Business Management, First Class** &middot; Brunel University London, 2026
 
-BSc (Hons) Accounting and Business Management, **First Class**, Brunel University London, 2026.
+I build the systems that produce financial numbers: the data pipeline, the calculation, the controls around it, and the screen someone reads it on. Python, C# and TypeScript; SQLite and PostgreSQL through SQLAlchemy; PySide6 and React on the front. Layered so the part that computes has no framework in it and can be tested headlessly, with the documentation that says what each figure means and how it was checked.
+
 London, UK &middot; [youngnug.com](https://youngnug.com) &middot; muawiyahjahan@gmail.com
 
 ---
@@ -17,7 +18,7 @@ Multi-Asset Heuristic Analytics Dashboard. Live stock and crypto data from eight
 
 It carries the paperwork as well as the code: a requirements note tying each acceptance check to the test that proves it, a data dictionary, a methodology note stating every formula, and a verification note of hand-worked answers the tests are checked against.
 
-Built in layers so the risk engine is pure Python with no Qt in it. That is what lets the headless suite — over 700 tests — run on every push across Windows and Linux on Python 3.11, 3.12 and 3.13, with `ruff` and `mypy` gating the same run.
+Built in layers so the risk engine is pure Python with no Qt in it. That is what lets the headless suite, over 700 tests, run on every push across Windows and Linux on Python 3.11, 3.12 and 3.13, with `ruff` and `mypy` gating the same run.
 
 `Python 3.11-3.13` `PySide6 / Qt` `NumPy` `SQLAlchemy` `pytest` `Hypothesis`
 
@@ -29,15 +30,13 @@ The product source is private. The linked repository is a written case study of 
 
 `Python` `FastAPI` `SQLAlchemy` `React` `TypeScript` `PostgreSQL`
 
-#### [YoungNug Companion](https://github.com/5Muawiyah/youngnug-companion) &middot; browser extension for job applications &middot; open source
+#### [Earshot](https://github.com/5Muawiyah/earshot) &middot; Windows tray utility
 
-<a href="https://github.com/5Muawiyah/youngnug-companion"><img src="https://raw.githubusercontent.com/5Muawiyah/youngnug-companion/main/docs/img/review_screen.png" alt="The Companion's review screen: every guessed field and drafted answer listed for approval before anything is written to the form" width="720"></a>
+Windows pages every paired Bluetooth device at boot, so a pair of earbuds left on your phone gets pulled onto the PC mid-listen, and there is no per-device setting to stop it. Earshot disables the earbuds' own Bluetooth device nodes while they are not in use, so Windows never pages them, and turns off the Hands-Free profile so nothing can drop them to call quality.
 
-The browser half of YoungNug, published in full under Apache-2.0. It captures a job advert from the page a student is reading and fills the application form from their profile, in their own signed-in browser. A dedicated adapter for each of eighteen application systems (Workday, Greenhouse, Lever, LinkedIn Easy Apply, Reed and the rest), a label-reading heuristic ladder for everything else, and one rule that never bends: it fills, shows a review screen, and stops. It never submits, never solves a captcha, never writes a password or a payment field, and a local kill switch works with the network down.
+C# on .NET 10, Windows Forms for the tray, Win32 and WinRT underneath. The privileged work runs in three SYSTEM scheduled tasks rather than in the tray process; setup checks every file it copies into Program Files against a SHA-256 manifest the build writes; the build fails on any compiler or analyser warning, and on any attempt to suppress one. The README says which behaviours are proven and which are still pending a live test on the hardware.
 
-The repository is written analysis-first: the process a student repeats by hand, the requirements the extension is tested against, and the decision log with the alternatives rejected, before the build detail.
-
-`JavaScript` `Chrome Manifest V3` `esbuild` `jsdom` `Playwright` `pytest`
+`C#` `.NET 10` `Win32 / WinRT` `PowerShell` `MSTest`
 
 ---
 
@@ -49,7 +48,7 @@ Code is how I make the finance work at scale. Both halves are the point.
 
 ### Toolbox
 
-**Data and code** &middot; Python (pandas, NumPy, pytest), SQL, SQLite / PostgreSQL / SQLAlchemy, TypeScript and React, PySide6 / Qt, Git
+**Data and code** &middot; Python (pandas, NumPy, pytest), C# / .NET, SQL, SQLite / PostgreSQL / SQLAlchemy, TypeScript and React, PySide6 / Qt, Git
 
 **Finance** &middot; financial modelling and DCF, market-risk analytics (VaR, Expected Shortfall), double-entry bookkeeping, Sage 50, advanced Excel
 
